@@ -1,4 +1,2 @@
-Flask==3.1.1
-gunicorn==23.0.0
-requests==2.32.4
+python-telegram-bot==22.5
 groq==0.30.0
